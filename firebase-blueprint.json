@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "userProfile": {
+      "title": "User Profile",
+      "description": "Stores basic user information and preferences.",
+      "type": "object",
+      "properties": {
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "provider": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "totalScore": { "type": "number" }
+      },
+      "required": ["displayName", "createdAt"]
+    },
+    "userScore": {
+      "title": "User Score",
+      "description": "Performance record for a specific unit.",
+      "type": "object",
+      "properties": {
+        "unitId": { "type": "string" },
+        "score": { "type": "number" },
+        "correctCount": { "type": "number" },
+        "totalCount": { "type": "number" },
+        "completedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["unitId", "score", "completedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "userProfile",
+      "description": "Public user profile data."
+    },
+    "/users/{userId}/scores/{scoreId}": {
+      "schema": "userScore",
+      "description": "Score records for the user."
+    }
+  }
+}

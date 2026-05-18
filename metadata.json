@@ -1,0 +1,6 @@
+{
+  "name": "Deutsch Pro: Algerian 3AS Quiz",
+  "description": "A professional German language quiz application tailored for the Algerian Baccalaureate (3AS Foreign Languages) curriculum, featuring units on Brain Drain, Environment, and Education, along with intensive grammar drills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
